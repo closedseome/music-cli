@@ -1,0 +1,8 @@
+"""musiccli — пакет для фильтрации и анализа музыкальной библиотеки (Closure_5)."""
+
+__version__ = "1.0.0"
+
+from .analyzers import Playlist
+from .pipeline import MusicPipeline
+
+__all__ = ["Playlist", "MusicPipeline", "__version__"]
