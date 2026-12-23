@@ -1,0 +1,8 @@
+[
+  {"title": "Ночной город", "genre": "rock", "duration": 210, "bpm": 120},
+  {"title": "Медный закат", "genre": "jazz", "duration": 300, "bpm": 90},
+  {"title": "Пульс трассы", "genre": "rock", "duration": 150, "bpm": 140},
+  {"title": "Неон и дождь", "genre": "electronic", "duration": 240, "bpm": 128},
+  {"title": "Тёплый винил", "genre": "jazz", "duration": 180, "bpm": 100}
+
+]
