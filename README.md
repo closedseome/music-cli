@@ -58,13 +58,38 @@ music-cli/
 
 ## Требования и установка
 
-Требуется **Python 3.9+**. Внешние зависимости не требуются.
+Для работы программы требуется:
+
+- Python 3.9 или новее.
+- Git.
+- Внешние Python-зависимости не требуются.
+
+### Клонирование репозитория
 
 ```bash
 git clone https://github.com/closedseome/music-cli.git
 cd music-cli
 ```
 
+### Создание виртуального окружения
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+### Проверка установки
+
+```bash
+python --version
+python main.py --help
+```
+
+### Запуск программы
+
+```bash
+python main.py -i data/tracks.json --mode stats
+```
 ## Таблица аргументов CLI
 
 | Аргумент | Короткий | Тип | Обязательный | По умолчанию | Описание |
