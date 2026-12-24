@@ -77,7 +77,8 @@ cd music-cli
 
 ```bash
 python3 -m venv .venv
-source .venv/bin/activate
+source .venv/bin/activate, если выполняется в Linux
+.venv\Scripts\activate.bat, если выполняется в cmd Windows
 ```
 
 ### Проверка установки
@@ -85,7 +86,7 @@ source .venv/bin/activate
 ```bash
 python --version
 python main.py --help
-```
+``` 
 
 ### Запуск программы
 
